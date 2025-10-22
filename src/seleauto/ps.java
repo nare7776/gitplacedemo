@@ -12,6 +12,9 @@ public class ps {
 	public void beforetestrun() {
 		
 		System.out.println("run me first");
+		System.out.println("i am here");
+		
 	}
+	
 
 }
