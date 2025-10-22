@@ -21,6 +21,7 @@ public class screenshot {
 		System.out.println(driver.getTitle());
 		File src = ((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
 		FileUtils.copyFile(src,new File("C:\\Users\\pinne\\screenshot.png"));
+		System.out.println("Screenshot taken");
 		
 
 	}
