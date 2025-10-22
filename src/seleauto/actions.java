@@ -21,6 +21,8 @@ public class actions {
 		WebElement move = driver.findElement(By.xpath("//a[@class='nav-a nav-a-2   nav-progressive-attribute'][1]"));
 		a.moveToElement(driver.findElement(By.id("twotabsearchtextbox"))).click().keyDown(Keys.SHIFT).sendKeys("hello").doubleClick().build().perform();
 		a.moveToElement(move).contextClick().build().perform();
+		System.out.println("Entered text successfully");
+		System.out.println("I have searched the item");
 	
 		
 
