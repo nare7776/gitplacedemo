@@ -1,0 +1,2 @@
+//module seleauto {
+//requires junit;}//
